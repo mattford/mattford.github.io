@@ -1163,7 +1163,29 @@ window.FIXTURE_DATA = {
       "date": "2026-12-09",
       "competition": "second_chance_cup",
       "round": "Second Round",
-      "note": "Second Round Second Chance Cup"
+      "home": "P Culkin",
+      "away": "A Pinn"
+    },
+    {
+      "date": "2026-12-09",
+      "competition": "second_chance_cup",
+      "round": "Second Round",
+      "home": "P Clatworthy",
+      "away": "M Anderson"
+    },
+    {
+      "date": "2026-12-09",
+      "competition": "second_chance_cup",
+      "round": "Second Round",
+      "home": "R Stone",
+      "away": "P McErlean"
+    },
+    {
+      "date": "2026-12-09",
+      "competition": "second_chance_cup",
+      "round": "Second Round",
+      "home": "S Hutchings",
+      "away": "S Clatworthy"
     },
     {
       "date": "2026-12-16",

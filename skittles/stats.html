@@ -180,7 +180,7 @@
         <h1 class="h2 header-title mb-0"><i class="bi bi-trophy-fill text-warning me-2"></i>Skittles Team Dashboard</h1>
         <p class="text-light-muted mb-0 small">Season Performance &amp; Player Statistics</p>
       </div>
-      <span class="badge bg-secondary bg-opacity-25 text-light px-3 py-2 border border-secondary border-opacity-50 fs-6">4 Matches Played</span>
+      <span class="badge bg-secondary bg-opacity-25 text-light px-3 py-2 border border-secondary border-opacity-50 fs-6">7 Matches Played</span>
     </header>
 
     <!-- Top KPI Row -->
@@ -188,15 +188,15 @@
       <div class="col-6 col-md-3">
         <div class="card p-3 kpi-card">
           <div class="kpi-title">Match Record</div>
-          <div class="kpi-value text-danger">0W - 4L</div>
-          <div class="small text-light-muted mt-1">4 Played</div>
+          <div class="kpi-value text-danger">1W - 6L</div>
+          <div class="small text-light-muted mt-1">7 Played</div>
         </div>
       </div>
       <div class="col-6 col-md-3">
         <div class="card p-3 kpi-card">
           <div class="kpi-title">Top Scorer (Total)</div>
-          <div class="kpi-value">Ian (160)</div>
-          <div class="small text-light-muted mt-1">6.67 per hand</div>
+          <div class="kpi-value">Ian (285)</div>
+          <div class="small text-light-muted mt-1">6.79 per hand</div>
         </div>
       </div>
       <div class="col-6 col-md-3">
@@ -278,17 +278,17 @@
   <script>
     // Raw Player Data
     const players = [
-      { name: "Ian", total: 160, hands: 24, avgHand: 6.67, highHand: 9, lowHand: 4, matches: [39, 38, 33, 50] },
-      { name: "Andy", total: 158, hands: 24, avgHand: 6.58, highHand: 9, lowHand: 4, matches: [38, 38, 43, 39] },
-      { name: "Matt", total: 156, hands: 24, avgHand: 6.50, highHand: 17, lowHand: 3, matches: [36, 34, 34, 52] },
-      { name: "Dave", total: 151, hands: 24, avgHand: 6.29, highHand: 9, lowHand: 3, matches: [43, 38, 32, 38] },
-      { name: "Laurence", total: 148, hands: 24, avgHand: 6.17, highHand: 9, lowHand: 0, matches: [41, 42, 26, 39] },
-      { name: "Steve", total: 123, hands: 18, avgHand: 6.83, highHand: 9, lowHand: 1, matches: [41, null, 38, 44] },
-      { name: "Scott", total: 66, hands: 12, avgHand: 5.50, highHand: 8, lowHand: 3, matches: [31, null, 35, null] },
-      { name: "Robert", total: 42, hands: 6, avgHand: 7.00, highHand: 8, lowHand: 5, matches: [null, null, 42, null] },
-      { name: "Roy", total: 38, hands: 6, avgHand: 6.33, highHand: 8, lowHand: 5, matches: [null, null, 38, null] },
-      { name: "Bob", total: 33, hands: 6, avgHand: 5.50, highHand: 7, lowHand: 3, matches: [33, null, null, null] },
-      { name: "Neil", total: 32, hands: 6, avgHand: 5.33, highHand: 8, lowHand: 2, matches: [null, null, 32, null] }
+      { name: "Ian", total: 285, hands: 42, avgHand: 6.79, highHand: 9, lowHand: 4, matches: [39, 38, 33, 50, 41, 44, 40] },
+      { name: "Matt", total: 278, hands: 42, avgHand: 6.62, highHand: 17, lowHand: 3, matches: [36, 34, 34, 52, 36, 48, 38] },
+      { name: "Andy", total: 275, hands: 42, avgHand: 6.55, highHand: 9, lowHand: 4, matches: [38, 38, 43, 39, 33, 49, 35] },
+      { name: "Steve", total: 235, hands: 36, avgHand: 6.53, highHand: 9, lowHand: 1, matches: [41, null, 38, 44, 36, 42, 34] },
+      { name: "Dave", total: 222, hands: 36, avgHand: 6.17, highHand: 9, lowHand: 3, matches: [43, 38, 32, 38, 34, 37, null] },
+      { name: "Laurence", total: 188, hands: 30, avgHand: 6.27, highHand: 9, lowHand: 0, matches: [41, 42, 26, 39, null, 40, null] },
+      { name: "Scott", total: 175, hands: 30, avgHand: 5.83, highHand: 9, lowHand: 1, matches: [31, null, 35, null, 33, 30, 46] },
+      { name: "Bob", total: 121, hands: 18, avgHand: 6.72, highHand: 13, lowHand: 3, matches: [33, null, null, null, null, 43, 45] },
+      { name: "Roy", total: 71, hands: 12, avgHand: 5.92, highHand: 9, lowHand: 4, matches: [null, null, 38, null, 33, null, null] },
+      { name: "Robert", total: 42, hands: 6, avgHand: 7.00, highHand: 8, lowHand: 5, matches: [null, null, 42, null, null, null, null] },
+      { name: "Neil", total: 32, hands: 6, avgHand: 5.33, highHand: 8, lowHand: 2, matches: [null, null, 32, null, null, null, null] }
     ];
 
     // Match Details
@@ -296,7 +296,10 @@
       { id: 1, date: "16 Sept 2026", venue: "Away", score: 342, oppScore: 376, result: "L", diff: -34, topScorer: "Dave (43)" },
       { id: 2, date: "23 Sept 2026", venue: "Away", score: 227, oppScore: 261, result: "L", diff: -34, topScorer: "Laurence (42)" },
       { id: 3, date: "07 Oct 2026", venue: "Home (Woodborough Inn)", score: 353, oppScore: 358, result: "L", diff: -5, topScorer: "Andy (43)" },
-      { id: 4, date: "21 Oct 2026", venue: "Away", score: 337, oppScore: 354, result: "L", diff: -17, topScorer: "Matt (52)" }
+      { id: 4, date: "21 Oct 2026", venue: "Away", score: 337, oppScore: 354, result: "L", diff: -17, topScorer: "Matt (52)" },
+      { id: 5, date: "28 Oct 2026", venue: "Home (Woodborough Inn)", score: 246, oppScore: 272, result: "L", diff: -26, topScorer: "Ian (41)" },
+      { id: 6, date: "11 Nov 2026", venue: "Away", score: 375, oppScore: 402, result: "L", diff: -27, topScorer: "Andy (49)" },
+      { id: 7, date: "18 Nov 2026", venue: "Home (Woodborough Inn)", score: 286, oppScore: 258, result: "W", diff: 28, topScorer: "Scott (46)" }
     ];
 
     // Populate Leaderboard Table
@@ -343,7 +346,9 @@
             <div class="card-body d-flex flex-column justify-content-between">
               <div>
                 <div class="d-flex justify-content-between align-items-center mb-2">
-                  <span class="badge bg-danger bg-opacity-25 text-danger border border-danger border-opacity-50">LOSS (${m.diff})</span>
+                  ${m.result === 'W'
+                    ? `<span class="badge bg-success bg-opacity-25 text-success border border-success border-opacity-50">WIN (+${m.diff})</span>`
+                    : `<span class="badge bg-danger bg-opacity-25 text-danger border border-danger border-opacity-50">LOSS (${m.diff})</span>`}
                   <small class="text-light-muted"><i class="bi bi-calendar-event me-1"></i>${m.date}</small>
                 </div>
                 <h6 class="fw-bold text-white mb-1">Match ${m.id}</h6>
