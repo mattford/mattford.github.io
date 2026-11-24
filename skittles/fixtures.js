@@ -1066,12 +1066,6 @@ window.FIXTURE_DATA = {
     {
       "date": "2026-11-25",
       "competition": "league",
-      "home": "A Pinn",
-      "away": "C Abbiss"
-    },
-    {
-      "date": "2026-11-25",
-      "competition": "league",
       "home": "M Turner",
       "away": "J Torrens-Spence"
     },
@@ -1606,6 +1600,12 @@ window.FIXTURE_DATA = {
       "competition": "league",
       "home": "M Turner",
       "away": "B Stephens"
+    },
+    {
+      "date": "2027-01-27",
+      "competition": "league",
+      "home": "A Pinn",
+      "away": "C Abbiss"
     },
     {
       "date": "2027-02-03",
